@@ -6,7 +6,6 @@ class OrderMethods:
     @allure.step("Создать заказ и вернуть код и тело ответа")
     def create_order_return_status_code_response_body(self,order_data):
         payload=order_data
-        print(payload)
         response = requests.post(urls.ORDER_API, data=payload)
         result = {"status_code": response.status_code, 
                   "response_body":response.json() if response.content else None}

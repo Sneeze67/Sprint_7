@@ -1,7 +1,7 @@
 import requests
 import pytest
 import allure
-from methods.order_methods import OrderMethods
+from methdods.order_methods import OrderMethods
 from data import OrderData
 @allure.feature("Заказ")
 class TestCourier:

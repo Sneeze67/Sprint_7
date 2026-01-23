@@ -1,25 +1,10 @@
 import requests
 import random
 import string
-import allure
 
-class RandomGenerator:
-    @staticmethod
-    def generate_random_string(length):
-        letters = string.ascii_lowercase
-        random_string = ''.join(random.choice(letters) for i in range(length))
-        return random_string
+
 class CourierData:
-    existing_courier = {
-    "login": "TestCourierCreationPleaseWork",
-    "password": "1234",
-    "firstName": "Maxim"}
-    existing_courier_changed = {
-    "login": "TestCourierCreationPleaseWork",
-    "password": "abcdefgh",
-    "firstName": "Slava"}
-    non_existent_courier = {"login": "ThisCourierDoesNotExistISwear",
-    "password": "1234"}
+    existing_courier_changed = {"password": "abcdefgh", "firstName": "Slava"}
     missing_fields = ["login","password"]
 class OrderData:
     order_data = [

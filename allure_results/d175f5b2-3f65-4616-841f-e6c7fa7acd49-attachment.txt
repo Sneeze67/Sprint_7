@@ -1,0 +1,1 @@
+{'firstName': 'Том', 'lastName': 'Джерри', 'address': 'Дом', 'metroStation': 7, 'phone': '+7 961 282 38 31', 'rentTime': 11, 'deliveryDate': '2026-03-15', 'comment': 'Совсем неважный комментарий', 'color': ['BLACK', 'GREY']}
